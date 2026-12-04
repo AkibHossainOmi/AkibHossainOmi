@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Md. Akib Hossain Omi&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 46, Total Commits  : 5494, Total PRs: 174, Total Issues: 113, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 46, Total Commits  : 5500, Total PRs: 174, Total Issues: 116, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 59.32649528225532;
+        stroke-dashoffset: 59.24978049238297;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >113</text>
+      >116</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
